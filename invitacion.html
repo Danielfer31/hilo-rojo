@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2a1d3f">
+  <title>Una carta para ti</title>
+  <meta property="og:title" content="Una carta para ti">
+  <meta property="og:description" content="Se abre hoy a las 8:00 p. m.">
+  <link rel="stylesheet" href="css/invitacion.css">
+</head>
+<body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <div class="fx" id="fx" aria-hidden="true"></div>
+
+  <main class="stage" id="stage" data-state="locked">
+    <svg class="thread" id="thread" viewBox="0 0 400 800" preserveAspectRatio="none" aria-hidden="true">
+      <path id="thread-path" d="M-10 120 C 90 40, 140 260, 220 190 S 330 60, 410 150" />
+    </svg>
+
+    <p class="kicker" id="kicker">Tienes una carta</p>
+
+    <button class="envelope" id="envelope" aria-label="Abrir la carta">
+      <span class="env-back"></span>
+      <span class="letter-wrap"><span class="letter" id="letter">
+        <span class="letter-inner">
+          <span class="l-small">para Loraine</span>
+          <span class="l-title">Hilo rojo</span>
+          <span class="l-text" id="l-text">
+            <span class="l-line">Dicen que un hilo rojo une a quienes están destinados a encontrarse.</span>
+            <span class="l-line">La distancia lo vuelve largo y flojo, pero nunca lo rompe.</span>
+            <span class="l-line">Esta noche quiero acortarlo contigo.</span>
+          </span>
+          <span class="l-when l-line">Hoy sábado · 8:00 p. m. (hora Colombia)</span>
+          <span class="l-sign l-line">— Daniel</span>
+        </span>
+      </span></span>
+      <span class="env-front"></span>
+      <span class="flap" id="flap"></span>
+      <span class="seal" id="seal"><span class="knot">&#10084;</span></span>
+    </button>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <p class="hint" id="hint">Se abre solo cuando llegue la hora.</p>
+
+    <a class="go" id="go" href="index.html" hidden>Entrar a la cita</a>
+  </main>
+
+  <script type="module" src="js/invitacion.js"></script>
+</body>
+</html>
