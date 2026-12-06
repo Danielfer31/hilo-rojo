@@ -5,12 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#fde6ee">
   <title>Hilo rojo</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261205b">
 </head>
 <body>
   <div id="ribbon" class="ribbon" hidden>Modo de prueba · compañera simulada</div>
   <svg id="thread-bar" class="thread-bar" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true" hidden></svg>
   <main id="app"><p class="loading">Hilo rojo…</p></main>
-  <script type="module" src="js/main.js"></script>
+  <script type="importmap">
+  {
+   "imports": {
+    "./js/content.js": "./js/content.js?v=20261205b",
+    "./js/invitacion.js": "./js/invitacion.js?v=20261205b",
+    "./js/logic/countdown.js": "./js/logic/countdown.js?v=20261205b",
+    "./js/logic/dealer.js": "./js/logic/dealer.js?v=20261205b",
+    "./js/logic/deck.js": "./js/logic/deck.js?v=20261205b",
+    "./js/logic/hold.js": "./js/logic/hold.js?v=20261205b",
+    "./js/logic/invite.js": "./js/logic/invite.js?v=20261205b",
+    "./js/logic/music.js": "./js/logic/music.js?v=20261205b",
+    "./js/logic/photo.js": "./js/logic/photo.js?v=20261205b",
+    "./js/logic/poem.js": "./js/logic/poem.js?v=20261205b",
+    "./js/logic/reveal.js": "./js/logic/reveal.js?v=20261205b",
+    "./js/logic/sky.js": "./js/logic/sky.js?v=20261205b",
+    "./js/logic/thread.js": "./js/logic/thread.js?v=20261205b",
+    "./js/main.js": "./js/main.js?v=20261205b",
+    "./js/room.js": "./js/room.js?v=20261205b",
+    "./js/simulator.js": "./js/simulator.js?v=20261205b",
+    "./js/sync-firebase.js": "./js/sync-firebase.js?v=20261205b",
+    "./js/sync.js": "./js/sync.js?v=20261205b",
+    "./js/ui/constellation.js": "./js/ui/constellation.js?v=20261205b",
+    "./js/ui/dom.js": "./js/ui/dom.js?v=20261205b",
+    "./js/ui/final.js": "./js/ui/final.js?v=20261205b",
+    "./js/ui/game.js": "./js/ui/game.js?v=20261205b",
+    "./js/ui/guide.js": "./js/ui/guide.js?v=20261205b",
+    "./js/ui/hold.js": "./js/ui/hold.js?v=20261205b",
+    "./js/ui/home.js": "./js/ui/home.js?v=20261205b",
+    "./js/ui/intro.js": "./js/ui/intro.js?v=20261205b",
+    "./js/ui/poem.js": "./js/ui/poem.js?v=20261205b",
+    "./js/ui/prompts.js": "./js/ui/prompts.js?v=20261205b",
+    "./js/ui/song.js": "./js/ui/song.js?v=20261205b",
+    "./js/ui/thread-view.js": "./js/ui/thread-view.js?v=20261205b",
+    "./vendor/astronomy.js": "./vendor/astronomy.js?v=20261205b",
+    "./firebase-config.js": "./firebase-config.js?v=20261205b"
+   }
+  }
+  </script>
+  <script type="module" src="js/main.js?v=20261205b"></script>
 </body>
 </html>
