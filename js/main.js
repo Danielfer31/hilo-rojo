@@ -11,6 +11,7 @@ import { renderHold } from "./ui/hold.js";
 import { renderPoem } from "./ui/poem.js";
 import { renderSong } from "./ui/song.js";
 import { renderFinal } from "./ui/final.js";
+import { renderGame } from "./ui/game.js";
 import { mountThread } from "./ui/thread-view.js";
 import { h } from "./ui/dom.js";
 
@@ -32,7 +33,7 @@ const ctx = { room, names: { me: "", partner: "" }, testMode, nav: null, enter: 
 let current = null;
 let stopThread = null;
 
-const SCREENS = { guide: renderGuide, prompts: renderPrompts, hold: renderHold, poem: renderPoem, song: renderSong, final: renderFinal };
+const SCREENS = { guide: renderGuide, prompts: renderPrompts, hold: renderHold, poem: renderPoem, song: renderSong, game: renderGame, final: renderFinal };
 
 function show(el) {
   current?._cleanup?.();

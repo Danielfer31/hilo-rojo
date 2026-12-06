@@ -13,7 +13,61 @@ export const STEPS = [
   { id: "toca", title: "Toca a la vez", emoji: "🤝", minutes: 5, screen: "hold" },
   { id: "poema", title: "Poema a cuatro manos", emoji: "✍️", minutes: 10, screen: "poem" },
   { id: "cancion", title: "Una canción que me recuerda a ti", emoji: "🎵", minutes: 10, screen: "song" },
+  { id: "penitencia", title: "Obedece o penitencia", emoji: "🔥", minutes: 15, screen: "game" },
   { id: "final", title: "Nuestra presentación", emoji: "💌", minutes: 10, screen: "final" },
+];
+
+// "Obedece o penitencia": one asks anything by video call; the other does it or says "penitencia".
+export const LEVELS = [
+  { id: "suave", label: "Coqueto 😉" },
+  { id: "picante", label: "Picante 🌶️" },
+  { id: "fuego", label: "Fuego 🔥" },
+];
+export const DARES = {
+  suave: [
+    "Mírame a los ojos 15 segundos sin reírte.",
+    "Manda un beso lento a la cámara.",
+    "Dime qué fue lo primero que te gustó de mí.",
+    "Susúrrame mi nombre como si me extrañaras muchísimo.",
+    "Dime qué es lo primero que me harías al verme en persona.",
+    "Muéstrame tu sonrisa más traviesa.",
+    "Acércate a la cámara y dime «te quiero cerca».",
+    "Dime tres cosas de mí que te tienen pensando en mí.",
+  ],
+  picante: [
+    "Baila para mí 20 segundos, bien despacio.",
+    "Muerde tu labio mirando a la cámara.",
+    "Pásate la mano por el cuello despacio, sin dejar de mirarme.",
+    "Cuéntame cómo sería nuestro beso al reencontrarnos.",
+    "Dime en qué parte te encanta que te besen.",
+    "Quítate algo pequeño: un accesorio, una media, lo que quieras.",
+    "Dime qué te pondrías para que yo no pueda concentrarme.",
+    "Dime tres cosas que te encanta que te haga.",
+  ],
+  fuego: [
+    "Susúrrame lo que quieres que te haga cuando nos veamos.",
+    "Cuéntame una fantasía que nunca me has dicho.",
+    "Descríbeme cómo me vas a recibir cuando nos veamos.",
+    "Dime qué extrañas más de mi piel, con todo detalle.",
+    "Hazme esa mirada que me deja sin aire y sostenla 10 segundos.",
+    "Dime con voz bajita qué harías si yo estuviera ahí ahora mismo.",
+    "Cuéntame qué es lo más atrevido que has pensado conmigo.",
+    "Dime cómo te gusta que te toquen cuando estás tranquila.",
+  ],
+};
+export const PENANCES = [
+  "Cántame un pedazo de una canción romántica.",
+  "Dime 5 cosas que te encantan de mí, sin parar.",
+  "Pon voz de telenovela y dime cuánto me extrañas.",
+  "Baila ridículo 15 segundos.",
+  "Haz tu mejor cara de enamorada sin reírte durante 10 segundos.",
+  "Cuéntame un secreto que nunca me hayas dicho.",
+  "Por la próxima ronda, llámame «mi amor» en cada frase.",
+  "Haz 10 sentadillas mirándome a los ojos.",
+  "Me debes un beso largo en persona. Dime cuándo lo cobro.",
+  "Déjame ponerte un apodo nuevo para el resto de la noche.",
+  "Imita cómo me ves cuando me río.",
+  "Dime dónde quieres que te bese primero cuando nos veamos.",
 ];
 
 export const BEFORE = [

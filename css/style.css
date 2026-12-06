@@ -118,3 +118,12 @@ input[type=date] { width: 100%; font: inherit; padding: 12px 14px; border-radius
 .intro ol, .intro ul { padding-left: 1.2em; margin: .4em 0 0; }
 .intro li { margin: .5em 0; }
 .intro-step { margin: .3em 0; }
+
+/* "Obedece o penitencia" */
+.game-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 12px; }
+.chip { border: 2px solid var(--lavender-deep); background: #fff; color: var(--ink); border-radius: 999px; padding: 8px 14px;
+  font: inherit; font-weight: 700; cursor: pointer; }
+.chip.on { background: var(--thread); border-color: var(--thread); color: #fff; }
+.game-card { min-height: 110px; display: flex; align-items: center; justify-content: center; text-align: center; }
+.game-text { font-size: 1.2rem; font-weight: 800; white-space: pre-line; margin: 0; }
+.game-score { text-align: center; }
